@@ -1,0 +1,26 @@
+# Keil MDK build artifacts (never commit binaries or local IDE state)
+*.o
+*.d
+*.crf
+*.axf
+*.bin
+*.hex
+*.htm
+*.lnp
+*.map
+*.lst
+*.dep
+*.build_log.htm
+*.scvd
+*.iex
+*.uvguix.*
+*.uvoptx
+Listings/
+Objects/
+DebugConfig/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.tmp
+.vscode/
